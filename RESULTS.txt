@@ -1,0 +1,120 @@
+
+== Theorem 3.2 (shaving): restricting the Sheriff to shaves changes neither Sh nor R  (0.0 s)
+PASS  Gamma_R and Gamma_S, 2 <= k <= 6, k < n <= 16: same Sh and R sets with and without the shave restriction   [120 games compared, 0 differ]
+
+== Lemma 3.3: every element of R(Gamma_R(n,k)) has at least s parts equal to 1  (0.1 s)
+PASS  2 <= k <= 10, k < n <= 24   [162 games, 0 exceptions]
+
+== Theorem 3.4 (reduction): frontiers of Gamma_S(n,k) are those of Gamma_R(n-1,k-1) with a part 1 appended  (0.3 s)
+PASS  2 <= k <= 7, k < n <= 18 (all splits allowed to both players)   [81 pairs, 0 differ]
+
+== Theorem 4.2: Gamma_R(n,k) has the saddle value v_k(n) for 1 <= k <= 5, n >= k+1  (0.3 s)
+PASS  2 <= k <= 5, k < n <= 40 (k = 1 is trivial)
+PASS  v_5(6) = (2,1,1,1,1) is the saddle value of Gamma_R(6,5) (all splits)   [R {(2,1,1,1,1)}, S {(2,1,1,1,1)}]
+PASS  v_5(7) = (3,1,1,1,1) is the saddle value of Gamma_R(7,5) (all splits)   [R {(3,1,1,1,1)}, S {(3,1,1,1,1)}]
+
+== Corollary 4.3: D^-(n,k) and D^+(n,k) for 2 <= k <= 5 (all splits allowed)  (0.7 s)
+PASS  D^-(n,k) = up-set of v_k(n), D^+(n,k) = down-set of v_{k-1}(n-1)+(1), both saddle values; k < n <= 22
+
+== Example 4.4: k = 3  (0.7 s)
+PASS  4 <= n <= 40: the two sets, their intersection for even n, disjointness for odd n
+
+== Lemma 5.1 (window): Robin Hood can keep every part created by him in [x-s, x+1]  (0.8 s)
+PASS  3 <= k <= 9, n <= 45, x >= s+2   [204 games]
+
+== Table 1 (offset game frontiers, k <= 12)  (1.1 s)
+PASS  k= 3 j=0: R {(0,-1)}, S {(0,-1)}   [computed R {(0,-1)}, S {(0,-1)}; stable from W=3 to W=4: True]
+PASS  k= 3 j=1: R {(1,-1)}, S {(1,-1)}   [computed R {(1,-1)}, S {(1,-1)}; stable from W=3 to W=4: True]
+PASS  k= 4 j=0: R {(0,0,-1)}, S {(0,0,-1)}   [computed R {(0,0,-1)}, S {(0,0,-1)}; stable from W=3 to W=4: True]
+PASS  k= 4 j=1: R {(1,0,-1)}, S {(1,0,-1)}   [computed R {(1,0,-1)}, S {(1,0,-1)}; stable from W=3 to W=4: True]
+PASS  k= 4 j=2: R {(1,0,0)}, S {(1,0,0)}   [computed R {(1,0,0)}, S {(1,0,0)}; stable from W=3 to W=4: True]
+PASS  k= 5 j=0: R {(0,0,-2)}, S {(0,0,-2)}   [computed R {(0,0,-2)}, S {(0,0,-2)}; stable from W=3 to W=4: True]
+PASS  k= 5 j=1: R {(1,0,-2)}, S {(1,0,-2)}   [computed R {(1,0,-2)}, S {(1,0,-2)}; stable from W=3 to W=4: True]
+PASS  k= 5 j=2: R {(1,0,-1)}, S {(1,0,-1)}   [computed R {(1,0,-1)}, S {(1,0,-1)}; stable from W=3 to W=4: True]
+PASS  k= 6 j=0: R {(0,0,-1,-1)}, S {(0,0,-1,-1)}   [computed R {(0,0,-1,-1)}, S {(0,0,-1,-1)}; stable from W=3 to W=4: True]
+PASS  k= 6 j=1: R {(1,0,-1,-1)}, S {(1,0,-1,-1)}   [computed R {(1,0,-1,-1)}, S {(1,0,-1,-1)}; stable from W=3 to W=4: True]
+PASS  k= 6 j=2: R {(1,0,0,-1)}, S {(1,0,0,-1)}   [computed R {(1,0,0,-1)}, S {(1,0,0,-1)}; stable from W=3 to W=4: True]
+PASS  k= 6 j=3: R {(1,1,0,-1)}, S {(1,1,0,-1)}   [computed R {(1,1,0,-1)}, S {(1,1,0,-1)}; stable from W=3 to W=4: True]
+PASS  k= 7 j=0: R {(0,0,-1,-2)}, S {(0,0,-1,-2)}   [computed R {(0,0,-1,-2)}, S {(0,0,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k= 7 j=1: R {(1,0,-1,-2)}, S {(1,0,-1,-2)}   [computed R {(1,0,-1,-2)}, S {(1,0,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k= 7 j=2: R {(1,0,0,-2)}, S {(1,0,0,-2)}   [computed R {(1,0,0,-2)}, S {(1,0,0,-2)}; stable from W=3 to W=4: True]
+PASS  k= 7 j=3: R {(1,1,0,-2)}, S {(1,1,0,-2)}   [computed R {(1,1,0,-2)}, S {(1,1,0,-2)}; stable from W=3 to W=4: True]
+PASS  k= 8 j=0: R {(0,0,0,-1,-2)}, S {(0,0,0,-1,-2)}   [computed R {(0,0,0,-1,-2)}, S {(0,0,0,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k= 8 j=1: R {(1,0,0,-1,-2)}, S {(1,0,0,-1,-2)}   [computed R {(1,0,0,-1,-2)}, S {(1,0,0,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k= 8 j=2: R {(1,0,0,0,-2)}, S {(1,0,0,0,-2)}   [computed R {(1,0,0,0,-2)}, S {(1,0,0,0,-2)}; stable from W=3 to W=4: True]
+PASS  k= 8 j=3: R {(1,1,0,-1,-1)}, S {(1,1,0,-1,-1)}   [computed R {(1,1,0,-1,-1)}, S {(1,1,0,-1,-1)}; stable from W=3 to W=4: True]
+PASS  k= 8 j=4: R {(1,1,0,0,-1)}, S {(1,1,0,0,-1)}   [computed R {(1,1,0,0,-1)}, S {(1,1,0,0,-1)}; stable from W=3 to W=4: True]
+PASS  k= 9 j=0: R {(0,0,0,-1,-3)}, S {(0,0,0,-1,-3)}   [computed R {(0,0,0,-1,-3)}, S {(0,0,0,-1,-3)}; stable from W=3 to W=4: True]
+PASS  k= 9 j=1: R {(1,0,0,-1,-3)}, S {(1,0,0,-1,-3)}   [computed R {(1,0,0,-1,-3)}, S {(1,0,0,-1,-3)}; stable from W=3 to W=4: True]
+PASS  k= 9 j=2: R {(1,0,0,0,-3)}, S {(1,0,0,0,-3)}   [computed R {(1,0,0,0,-3)}, S {(1,0,0,0,-3)}; stable from W=3 to W=4: True]
+PASS  k= 9 j=3: R {(1,1,0,-1,-2)}, S {(1,1,0,-1,-2)}   [computed R {(1,1,0,-1,-2)}, S {(1,1,0,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k= 9 j=4: R {(1,1,0,0,-2)}, S {(1,1,0,0,-2)}   [computed R {(1,1,0,0,-2)}, S {(1,1,0,0,-2)}; stable from W=3 to W=4: True]
+PASS  k=10 j=0: R {(0,0,0,0,-2,-2)}, S {(0,0,0,0,-2,-2)}   [computed R {(0,0,0,0,-2,-2)}, S {(0,0,0,0,-2,-2)}; stable from W=3 to W=4: True]
+PASS  k=10 j=1: R {(1,0,0,0,-2,-2)}, S {(1,0,0,-1,-1,-2)}   [computed R {(1,0,0,0,-2,-2)}, S {(1,0,0,-1,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k=10 j=2: R {(1,0,0,0,-1,-2)}, S {(1,0,0,0,-1,-2)}   [computed R {(1,0,0,0,-1,-2)}, S {(1,0,0,0,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k=10 j=3: R {(1,1,0,0,-1,-2)}, S {(1,1,0,0,-1,-2)}   [computed R {(1,1,0,0,-1,-2)}, S {(1,1,0,0,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k=10 j=4: R {(1,1,0,0,0,-2)}, S {(1,1,0,0,0,-2)}   [computed R {(1,1,0,0,0,-2)}, S {(1,1,0,0,0,-2)}; stable from W=3 to W=4: True]
+PASS  k=10 j=5: R {(1,1,1,0,0,-2)}, S {(1,1,1,0,0,-2)}   [computed R {(1,1,1,0,0,-2)}, S {(1,1,1,0,0,-2)}; stable from W=3 to W=4: True]
+PASS  k=11 j=0: R {(0,0,0,0,-2,-3)}, S {(0,0,0,0,-2,-3)}   [computed R {(0,0,0,0,-2,-3)}, S {(0,0,0,0,-2,-3)}; stable from W=3 to W=4: True]
+PASS  k=11 j=1: R {(1,0,0,0,-2,-3)}, S {(1,0,0,-1,-1,-3)}   [computed R {(1,0,0,0,-2,-3)}, S {(1,0,0,-1,-1,-3)}; stable from W=3 to W=4: True]
+PASS  k=11 j=2: R {(1,0,0,0,-1,-3)}, S {(1,0,0,0,-1,-3)}   [computed R {(1,0,0,0,-1,-3)}, S {(1,0,0,0,-1,-3)}; stable from W=3 to W=4: True]
+PASS  k=11 j=3: R {(1,1,0,0,-1,-3)}, S {(1,1,0,0,-1,-3)}   [computed R {(1,1,0,0,-1,-3)}, S {(1,1,0,0,-1,-3)}; stable from W=3 to W=4: True]
+PASS  k=11 j=4: R {(1,1,0,0,0,-3)}, S {(1,1,0,0,0,-3)}   [computed R {(1,1,0,0,0,-3)}, S {(1,1,0,0,0,-3)}; stable from W=3 to W=4: True]
+PASS  k=11 j=5: R {(1,1,1,0,0,-3)}, S {(1,1,1,0,0,-3)}   [computed R {(1,1,1,0,0,-3)}, S {(1,1,1,0,0,-3)}; stable from W=3 to W=4: True]
+PASS  k=12 j=0: R {(0,0,0,0,0,-2,-3)}, S {(0,0,0,0,0,-2,-3)}   [computed R {(0,0,0,0,0,-2,-3)}, S {(0,0,0,0,0,-2,-3)}; stable from W=3 to W=4: True]
+PASS  k=12 j=1: R {(1,0,0,0,-1,-1,-3)}, S {(1,0,0,0,-1,-1,-3)}   [computed R {(1,0,0,0,-1,-1,-3)}, S {(1,0,0,0,-1,-1,-3)}; stable from W=3 to W=4: True]
+PASS  k=12 j=2: R {(1,0,0,0,0,-1,-3)}, S {(1,0,0,0,0,-2,-2), (0,0,0,0,0,0,-3)}   [computed R {(1,0,0,0,0,-1,-3)}, S {(1,0,0,0,0,-2,-2), (0,0,0,0,0,0,-3)}; stable from W=3 to W=4: True]
+PASS  k=12 j=3: R {(1,1,0,0,0,-2,-2)}, S {(1,1,0,0,-1,-1,-2)}   [computed R {(1,1,0,0,0,-2,-2)}, S {(1,1,0,0,-1,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k=12 j=4: R {(1,1,1,0,0,-2,-2), (1,1,0,0,0,0,-3)}, S {(1,1,0,0,0,-1,-2)}   [computed R {(1,1,1,0,0,-2,-2), (1,1,0,0,0,0,-3)}, S {(1,1,0,0,0,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k=12 j=5: R {(1,1,1,0,0,-1,-2)}, S {(1,1,1,0,0,-1,-2)}   [computed R {(1,1,1,0,0,-1,-2)}, S {(1,1,1,0,0,-1,-2)}; stable from W=3 to W=4: True]
+PASS  k=12 j=6: R {(1,1,1,1,0,-1,-2)}, S {(1,1,1,1,0,-1,-2)}   [computed R {(1,1,1,1,0,-1,-2)}, S {(1,1,1,1,0,-1,-2)}; stable from W=3 to W=4: True]
+PASS  every class has a saddle value for k <= 9
+PASS  k = 10 and k = 11: exactly one residue class without a saddle value   [{10: 1, 11: 1}]
+PASS  k = 12: some frontiers are not principal   [classes j = [2, 4]]
+PASS  k <= 5: Table 1 agrees with Theorem 4.2 (x + offsets = v_k(n) for n = (r+1)x + j, x = 20)
+
+== Theorem 6.1 (k = 12, n = 7x+4): the offset game Omega(6,5,4)  (15.1 s)
+PASS  tau_A and tau_B are incomparable
+PASS  tau_M is the meet of tau_A and tau_B   [meet = (1,1,0,0,0,-1,-2)]
+PASS  for x = 33, A and B are incomparable partitions of 7x+4 and M is their meet
+PASS  x >= 33 is the condition x - 3 > 6*4 + 5 of Lemma 5.4
+PASS  Robin Hood can force tau_A in Omega(6,5,4)
+PASS  Robin Hood can force tau_B in Omega(6,5,4)
+PASS  Robin Hood cannot force tau_M in Omega(6,5,4) (offsets |delta| <= 4L)
+PASS  ... and still cannot with offsets |delta| <= 6L
+
+== Remark after Theorem 6.1 (k = 10, n = 6x+1)  (33.0 s)
+PASS  Omega(5,4,1): Robin Hood can force (1,0,0,0,-2,-2)
+PASS  Omega(5,4,1): Robin Hood cannot force (1,0,0,-1,-1,-2)
+PASS  Omega(5,4,1): the Sheriff can force (1,0,0,-1,-1,-2) from above
+PASS  x >= 22 is the condition x - 2 > 5*3 + 4 of Lemma 5.4
+PASS  Gamma_R(31,10) has no saddle value (direct search of the full game)   [R {(6,5,5,5,3,3,1,1,1,1)}, S {(6,5,5,4,4,3,1,1,1,1)}]
+
+== Section 6: Gamma_R(17,8)  (33.1 s)
+PASS  Robin Hood's frontier of Gamma_R(17,8) is {(4,4,2,2,2,1,1,1), (4,3,3,3,1,1,1,1)} (all splits)   [{(4,4,2,2,2,1,1,1), (4,3,3,3,1,1,1,1)}]
+PASS  the two are incomparable
+PASS  (17,8) is the smallest non-principal frontier (all n <= 17)   [[(17, 8)]]
+PASS  all classes of Omega(4,3,j) have saddle values
+
+== Table 2: non-principal frontiers of Gamma_R(n,k) for small n  (33.2 s)
+PASS  k in 2..10, n in 3..30: Robin Hood's non-principal frontiers [(17, 8), (23, 10), (29, 10)]   [computed [(17, 8), (23, 10), (29, 10)], 1 s]
+PASS  k in 2..10, n in 3..30: Sheriff's non-principal frontiers [(21, 10)]   [computed [(21, 10)]]
+PASS  k in 12..12, n in 24..34: Robin Hood's non-principal frontiers [(29, 12), (30, 12), (32, 12)]   [computed [(29, 12), (30, 12), (32, 12)], 1 s]
+PASS  k in 12..12, n in 24..34: Sheriff's non-principal frontiers [(27, 12)]   [computed [(27, 12)]]
+PASS  k in 14..14, n in 30..40: Robin Hood's non-principal frontiers [(30, 14), (36, 14), (37, 14), (38, 14), (39, 14)]   [computed [(30, 14), (36, 14), (37, 14), (38, 14), (39, 14)], 5 s]
+PASS  k in 14..14, n in 30..40: Sheriff's non-principal frontiers [(32, 14), (35, 14)]   [computed [(32, 14), (35, 14)]]
+PASS  Robin Hood's frontier at (39,14) has the three listed elements   [{(7,5,4,4,4,4,4,1,1,1,1,1,1,1), (6,5,5,5,4,3,3,2,1,1,1,1,1,1), (5,5,5,5,5,4,3,1,1,1,1,1,1,1)}]
+PASS  ... one of them has one more part 1 than the others
+PASS  Theorem 3.4: (21,10) gives a non-principal D^+(22,11)
+
+== Information only (not a check): where Gamma_R(n,k) starts to follow the offset game  (40.0 s)
+INFO  k= 3: frontiers equal x (+) Omega for 4 <= n <= 30 (2k+2 = 8)
+INFO  k= 4: frontiers equal x (+) Omega for 5 <= n <= 30 (2k+2 = 10)
+INFO  k= 5: frontiers equal x (+) Omega for 8 <= n <= 30 (2k+2 = 12)
+INFO  k= 6: frontiers equal x (+) Omega for 8 <= n <= 30 (2k+2 = 14)
+INFO  k= 7: frontiers equal x (+) Omega for 12 <= n <= 30 (2k+2 = 16)
+INFO  k= 8: frontiers equal x (+) Omega for 18 <= n <= 30 (2k+2 = 18)
+INFO  k= 9: frontiers equal x (+) Omega for 18 <= n <= 30 (2k+2 = 20)
+INFO  k=10: frontiers equal x (+) Omega for 30 <= n <= 30 (2k+2 = 22)
+
+84 checks, 84 passed, 0 failed, 40 s

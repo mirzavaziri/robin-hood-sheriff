@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: The Robin Hood and Sheriff game"
+authors:
+  - family-names: Mirzavaziri
+    given-names: Madjid
+    affiliation: "Ferdowsi University of Mashhad"
+  - family-names: Yaqubi
+    given-names: Daniel
+    affiliation: "University of Torbat-e Jam"
+version: "1.0"
+license: MIT
+url: "https://mirzavaziri.arith.land/papers/robin-hood-sheriff/"
+repository-code: "https://github.com/mirzavaziri/robin-hood-sheriff"
+keywords:
+  - combinatorial games
+  - integer partitions
+  - dominance order
+  - majorization

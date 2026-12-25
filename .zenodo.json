@@ -1,0 +1,15 @@
+{
+  "title": "Code for: The Robin Hood and Sheriff game",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "Verification code accompanying the paper by Madjid Mirzavaziri and Daniel Yaqubi on a ruler-cutting game in which a Sheriff wants unequal pieces and Robin Hood wants equal ones, compared in the dominance order of partitions. The script solves the game exactly on partitions and checks the shaving theorem, the reduction theorem, the saddle values for at most five pieces, the frontiers of the offset game for k up to 12 (Table 1), the k = 12 and k = 10 counterexamples in the offset game, and the non-principal frontiers of Table 2.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["combinatorial games", "integer partitions", "dominance order", "majorization", "Banach-Mazur game"],
+  "related_identifiers": [
+    {"identifier": "https://mirzavaziri.arith.land/papers/robin-hood-sheriff/", "relation": "isSupplementTo", "resource_type": "publication-preprint"}
+  ]
+}

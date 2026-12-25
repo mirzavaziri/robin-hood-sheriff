@@ -3,6 +3,8 @@
 Verification code for the paper *The Robin Hood and Sheriff game* by **Madjid Mirzavaziri** and **Daniel Yaqubi**
 ([paper page](https://mirzavaziri.arith.land/papers/robin-hood-sheriff/)).
 
+Archived version: [doi:10.5281/zenodo.25633073](https://doi.org/10.5281/zenodo.25633073).
+
 Two players take turns cutting a ruler of length `n` at integer marks until it lies in `k` pieces. The Sheriff
 wants the sorted lengths to be unequal and Robin Hood wants them equal, both measured in the dominance order of
 partitions. The paper shows that the Sheriff never loses by cutting off unit pieces, solves the game for `k <= 5`,

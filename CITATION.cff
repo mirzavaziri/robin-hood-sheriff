@@ -12,6 +12,7 @@ version: "1.0"
 license: MIT
 url: "https://mirzavaziri.arith.land/papers/robin-hood-sheriff/"
 repository-code: "https://github.com/mirzavaziri/robin-hood-sheriff"
+doi: "10.5281/zenodo.25633073"
 keywords:
   - combinatorial games
   - integer partitions
